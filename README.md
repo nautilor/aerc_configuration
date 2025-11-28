@@ -37,6 +37,10 @@ outgoing      = smtp://username%40gmail.com:PASSWORD@smtp.gmail.com:587
 default       = INBOX
 from          = Full Name <username@gmail.com>
 cache-headers = true
+folder-map = ~/.config/aerc/remap/gmail.conf
+enable-folders-sort = true
+folders-sort = INBOX, Archive, Sent, Starred, Important, Drafts, Spam, Trash
+folders-exclude = [gmail]/[Gmail]/Trash
 ```
 
 ### IMPORTANT
@@ -76,6 +80,10 @@ from          = Full Name <username@outlook.com>
 cache-headers = true
 source-cred-cmd   = oama access username@outlook.com
 outgoing-cred-cmd = oama access username@outlook.com
+folder-map = ~/.config/aerc/remap/outlook.conf
+enable-folders-sort = true
+folders-sort = INBOX, Archive, Sent, Starred, Important, Drafts, Spam, Trash
+folders-exclude = Calendar/Birthdays, Contacts, Notes, RSS Feeds, Sync Issues, Tasks, Deleted Items
 ```
 ### IMPORTANT
 - On the source and outgoing lines the mail address must be URL encoded. Replace `@` with `%40`.
